@@ -157,6 +157,14 @@ However, the alphabet sequence makes it predictable. This demonstrates that char
 
 A more advanced password checker should identify predictable sequences, keyboard patterns, common substitutions, and estimate password-guessing difficulty.
 
+## Screenshots
+
+### Program Execution
+![Program Execution](screenshots/program-execution.png)
+
+### Test Results
+![Test Results](screenshots/test-results.png)
+
 ## 🔒 Security Considerations
 
 - The program uses `getpass` to hide password input in supported terminals.
