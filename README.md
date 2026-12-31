@@ -160,10 +160,10 @@ A more advanced password checker should identify predictable sequences, keyboard
 ## Screenshots
 
 ### Program Execution
-![Program Execution](screenshots/Program-Execution.png)
+![Program Execution](Screenshots/Program-Execution.png)
 
 ### Test Results
-![Test Results](screenshots/Test-Results.png)
+![Test Results](Screenshots/Test-Results.png)
 
 ## 🔒 Security Considerations
 
